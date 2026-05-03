@@ -36,8 +36,9 @@ android {
   }
 
   compileOptions {
-    sourceCompatibility JavaVersion.VERSION_1_7
-    targetCompatibility JavaVersion.VERSION_1_7
+    sourceCompatibility JavaVersion.VERSION_1_8
+    targetCompatibility JavaVersion.VERSION_1_8
+    coreLibraryDesugaringEnabled true  // 兼容低版本
   }
 
   packagingOptions {
@@ -50,4 +51,5 @@ dependencies {
   implementation 'com.github.MuntashirAkon:libadb-android:3.0.0'
   implementation 'com.github.MuntashirAkon:sun-security-android:1.1'
   implementation 'org.lsposed.hiddenapibypass:hiddenapibypass:4.3'
+  coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
 }
