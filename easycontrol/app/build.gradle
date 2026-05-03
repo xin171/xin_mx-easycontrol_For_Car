@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-  namespace 'top.eiyooooo.easycontrol'
+  namespace 'top.eiyooooo.easycontrol.app'
   compileSdk 33
 
   defaultConfig {
-    applicationId "top.eiyooooo.easycontrol"
+    applicationId "top.eiyooooo.easycontrol.app"
     minSdk 16          // 支持 Android 4.1
     targetSdk 33
     multiDexEnabled true  // 👈 必须加这一行
