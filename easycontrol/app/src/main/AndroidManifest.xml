@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-  xmlns:tools="http://schemas.android.com/tools">
+  xmlns:tools="http://schemas.android.com/tools"
+  package="top.eiyooooo.easycontrol">
 
   <uses-permission android:name="android.permission.INTERNET" /> <!-- 网络 -->
   <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -12,6 +13,10 @@
   <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:ignore="ProtectedPermissions" /> <!-- 使用统计 -->
 
   <uses-feature android:name="android.hardware.usb.host" />
+  <uses-sdk
+        android:minSdkVersion="16"
+        android:targetSdkVersion="33"
+        tools:overrideLibrary="android.sun.security" />
 
   <application
     android:name=".helper.MyApplication"
