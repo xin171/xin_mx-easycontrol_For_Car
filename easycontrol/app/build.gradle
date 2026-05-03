@@ -4,12 +4,13 @@ plugins {
 
 android {
   namespace 'top.eiyooooo.easycontrol.app'
-  compileSdk 34
+  compileSdk 33
 
   defaultConfig {
     applicationId 'top.eiyooooo.easycontrol.app'
     minSdk 16          // 支持 Android 4.1
-    targetSdk 34
+    targetSdk 33
+    multiDexEnabled true  // 👈 必须加这一行
     versionCode 10610
     versionName "1.6.10"
     ndk {
@@ -52,4 +53,5 @@ dependencies {
   implementation 'com.github.MuntashirAkon:sun-security-android:1.1'
   implementation 'org.lsposed.hiddenapibypass:hiddenapibypass:4.3'
   coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs:2.0.4'
+  implementation 'androidx.multidex:multidex:2.0.1'
 }
